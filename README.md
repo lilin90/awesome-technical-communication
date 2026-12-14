@@ -194,9 +194,10 @@ and Inclusion of the Profession](https://doi.org/10.55177/tc583549)<!--([PDF](/r
 ### 🤖 AI
 
 + [Advent of Agents](https://adventofagents.com/) by Google Cloud
-  - [Season 1 · Dec 2025 🎄](https://adventofagents.com/2025/12/)
-  - [Season 2 · Mar 2026 🌸](https://adventofagents.com/2026/03/)
-  - [Season 3 · Oct 2026 🎃](https://adventofagents.com/2026/10/)
+  - [Season 1 · Dec 2025 🎄](https://adventofagents.com/2025/12/): Agent Fundamentals & Tool Calling
+  - [Season 2 · Mar 2026 🌸](https://adventofagents.com/2026/03/): Production Agents, ADK & A2UI
+  - [Season 3 · Oct 2026 🎃](https://adventofagents.com/2026/10/): Agent Governance and Security
+  - [Season 4 · Dec 2026 ✨](https://adventofagents.com/2026/12/): Getting Work Done with Gemini
 + [Hello-Agents](https://github.com/datawhalechina/Hello-Agents): Building an AI Agent from Scratch
   - Chinese: <https://hello-agents.datawhale.cc/>
   - English: <https://hello-agents.datawhale.cc/#/en/>

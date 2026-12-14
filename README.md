@@ -201,6 +201,7 @@ and Inclusion of the Profession](https://doi.org/10.55177/tc583549)<!--([PDF](/r
 + [Hello-Agents](https://github.com/datawhalechina/Hello-Agents): Building an AI Agent from Scratch
   - Chinese: <https://hello-agents.datawhale.cc/>
   - English: <https://hello-agents.datawhale.cc/#/en/>
++ [Cotton for Technical Writers](https://www.heycotton.app/for/technical-writers): Chrome extension AI assistant for technical writers — do a task once and get a step-by-step guide with a picture of each step; changelogs in one column, engineer calls noted, Markdown drafts. Built by the submitter
 
 ## Resources in Chinese 中文资源
 
